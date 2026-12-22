@@ -39,7 +39,7 @@ All three runs are in [`examples/`](examples/) and can be opened in the dashboar
 
 ## The release gate in action
 
-A "degraded" profile of the reference agent turns off three safeguards (numeric grounding, safety notices, follow-up handling) and lowers the confidence threshold, the way a careless prompt or config change would. Averages fall by only 8–21 points, but the gate fails on the specific cases that matter:
+A "degraded" profile of the reference agent turns off three safeguards (numeric grounding, safety notices, follow-up handling) and lowers the confidence threshold, the way a careless prompt or config change would. Averages fall by only 8-21 points, but the gate fails on the specific cases that matter:
 
 ```
 $ agenteval demo

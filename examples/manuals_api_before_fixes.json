@@ -708,7 +708,7 @@
       "reasons": {},
       "retrieval_hit": 1.0,
       "latency_ms": 12.7,
-      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 \u2014\u2014 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [2]\n\nFigure 5-1 shows top-oil temperature rise against load. [1]\n\nThe rated average winding rise is 65 C and the rated top-oil rise is 55 C. [1]",
+      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 -- 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [2]\n\nFigure 5-1 shows top-oil temperature rise against load. [1]\n\nThe rated average winding rise is 65 C and the rated top-oil rise is 55 C. [1]",
       "citations": [
         "CE-DT-100 Rev C, p.4, 5 Loading and temperature",
         "CE-DT-100 Rev C, p.4, 5 Loading and temperature"
@@ -762,7 +762,7 @@
       "reasons": {},
       "retrieval_hit": 1.0,
       "latency_ms": 14.1,
-      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 \u2014\u2014 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [1]\n\nShort-time loading up to 1.2 per unit for 2 hours is acceptable when ambient is below 30 C. [2]",
+      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 -- 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [1]\n\nShort-time loading up to 1.2 per unit for 2 hours is acceptable when ambient is below 30 C. [2]",
       "citations": [
         "CE-DT-100 Rev C, p.4, 5 Loading and temperature",
         "CE-DT-100 Rev C, p.4, 5 Loading and temperature"

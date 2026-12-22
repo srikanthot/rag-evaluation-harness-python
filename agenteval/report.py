@@ -48,7 +48,7 @@ def markdown(report: dict, gate: GateResult | None = None, baseline: dict | None
         lines += ["", "### Regressions (passed in baseline, fail now)", ""]
         for r in gate.regressions:
             why = "; ".join(f"{k}: {v}" for k, v in r["reasons"].items())
-            lines.append(f"- `{r['id']}`{' **critical**' if r['critical'] else ''}: {r['question']} — {why}")
+            lines.append(f"- `{r['id']}`{' **critical**' if r['critical'] else ''}: {r['question']} - {why}")
     if gate and gate.fixes:
         lines += ["", "### Fixed (failed in baseline, pass now)", ""]
         lines += [f"- `{r['id']}`: {r['question']}" for r in gate.fixes]
