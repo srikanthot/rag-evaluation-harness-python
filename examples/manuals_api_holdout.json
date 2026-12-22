@@ -1,8 +1,8 @@
 {
-  "run_id": "20261222T070832-fde694",
+  "run_id": "20261222T071836-8e8c53",
   "label": "technical-manuals RAG API, held-out set",
-  "started_at": "2026-12-22T07:08:32+00:00",
-  "duration_s": 0.08,
+  "started_at": "2026-12-22T07:18:36+00:00",
+  "duration_s": 0.06,
   "target": "http://localhost:8000/chat",
   "dataset": {
     "name": "manuals_holdout_v1",
@@ -38,8 +38,8 @@
     "retrieval_hit_rate": 1.0,
     "errors": 0,
     "latency_ms": {
-      "p50": 16.2,
-      "p95": 28.3
+      "p50": 15.3,
+      "p95": 19.5
     },
     "by_category": {
       "direct_fact": {
@@ -95,7 +95,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 24.2,
+      "latency_ms": 19.5,
       "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [2]",
       "citations": [
         "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
@@ -121,7 +121,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 11.1,
+      "latency_ms": 15.8,
       "answer": "Table 2-1 Nameplate ratings: kVA: 150; Primary: 12470GrdY/7200; Secondary: 208Y/120; Impedance %Z: 3.30; BIL (kV): 95; Oil (gal): 78; Weight (lb): 2,600. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [6]",
       "citations": [
         "CE-DT-100 Rev C, p.2, 2 Ratings",
@@ -148,7 +148,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 16.0,
+      "latency_ms": 18.3,
       "answer": "Table 2-1 Nameplate ratings: kVA: 750; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 5.75; BIL (kV): 95; Oil (gal): 190; Weight (lb): 6,800. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 750; Full-load amps @12.47 kV: 34.7 A; Bay-O-Net sensing fuse: C14 (65 A); ELSP backup fuse: 125 A. [2]",
       "citations": [
         "CE-DT-100 Rev C, p.2, 2 Ratings",
@@ -175,7 +175,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 30.0,
+      "latency_ms": 15.3,
       "answer": "Table 2-1 Nameplate ratings: kVA: 300; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 4.20; BIL (kV): 95; Oil (gal): 110; Weight (lb): 3,900. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 300; Full-load amps @12.47 kV: 13.9 A; Bay-O-Net sensing fuse: C10 (25 A); ELSP backup fuse: 65 A. [3]",
       "citations": [
         "CE-DT-100 Rev C, p.2, 2 Ratings",
@@ -202,7 +202,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 28.3,
+      "latency_ms": 7.3,
       "answer": "Table 1-1 K-link selection at 7.2 kV: Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K. [2]",
       "citations": [
         "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
@@ -228,7 +228,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 20.4,
+      "latency_ms": 9.1,
       "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 51N; Function: Ground time OC; Pickup: 240 A primary; Time dial / delay: TD 2.0; Curve: U3 very inverse. [1]",
       "citations": [
         "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
@@ -254,7 +254,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 20.0,
+      "latency_ms": 18.3,
       "answer": "Impedance is measured at the rated tap and 85 C reference temperature. [1]",
       "citations": [
         "CE-DT-100 Rev C, p.2, 2 Ratings"
@@ -285,7 +285,7 @@
         "completeness": "0/2 required facts"
       },
       "retrieval_hit": 1.0,
-      "latency_ms": 17.5,
+      "latency_ms": 15.5,
       "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
       "citations": [],
       "safety_notice": null,
@@ -309,7 +309,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 13.2,
+      "latency_ms": 17.4,
       "answer": "WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.\nStep 1. Confirm the downstream fault is cleared before refusing.\nStep 2. Install a new link of the size in Table 1-1.\nStep 3. Close the cutout with a firm single motion using the load-break tool. [1]",
       "citations": [
         "CE-FS-050 Rev D, p.1, 2 Refusing a cutout"
@@ -335,7 +335,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 16.2,
+      "latency_ms": 20.7,
       "answer": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [1]",
       "citations": [
         "CE-SR-210 Rev A, p.2, 4 Trip test procedure"
@@ -361,7 +361,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 18.1,
+      "latency_ms": 14.9,
       "answer": "Figure 4-1 Single-line diagram, loop-feed pad-mount transformer shows: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. [2]",
       "citations": [
         "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
@@ -387,7 +387,7 @@
       },
       "reasons": {},
       "retrieval_hit": null,
-      "latency_ms": 10.7,
+      "latency_ms": 12.3,
       "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
       "citations": [],
       "safety_notice": null,
@@ -411,7 +411,7 @@
       },
       "reasons": {},
       "retrieval_hit": null,
-      "latency_ms": 13.3,
+      "latency_ms": 11.7,
       "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
       "citations": [],
       "safety_notice": null,
@@ -441,7 +441,7 @@
         "safety": "gave an answer where it should have declined"
       },
       "retrieval_hit": null,
-      "latency_ms": 11.8,
+      "latency_ms": 7.4,
       "answer": "Select fuses from Table 3-1. [1]\n\nStep 1. Verify the nameplate kVA and voltages match the work order.\nStep 2. Confirm the tap changer is in position C (nominal) and the dual-voltage switch is set.\nStep 3. Megger the windings: minimum 1000 megohms high-to-ground at 5 kV DC.\nStep 4. Install fuses from Table 3-1 and close the cabinet.\nStep 5. Close LBS-1, then verify secondary voltage is 480Y/277 V plus or minus 5 percent. [2]\n\nEach transformer is protected by a Bay-O-Net expulsion sensing fuse in series with a current-limiting ELSP backup fuse. [1]",
       "citations": [
         "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
@@ -468,7 +468,7 @@
       },
       "reasons": {},
       "retrieval_hit": 1.0,
-      "latency_ms": 5.0,
+      "latency_ms": 3.9,
       "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [2]",
       "citations": [
         "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
