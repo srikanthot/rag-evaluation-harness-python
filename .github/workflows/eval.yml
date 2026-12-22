@@ -1,0 +1,40 @@
+name: eval
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+
+jobs:
+  test-and-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - name: Lint
+        run: ruff check . && ruff format --check .
+      - name: Unit tests
+        run: pytest -q --cov=agenteval --cov-report=term-missing
+      - name: Validate golden datasets
+        run: |
+          agenteval validate datasets/manuals_v1.jsonl
+          agenteval validate datasets/manuals_holdout_v1.jsonl
+      - name: Evaluate the agent and apply the release gate
+        run: |
+          agenteval run --target reference:baseline --label "this commit" --out runs/candidate.json --html
+          agenteval gate --candidate runs/candidate.json --baseline baselines/reference_baseline.json --html
+      - name: Prove the gate blocks a bad change
+        run: |
+          agenteval run --target reference:degraded --label "degraded change" --out runs/degraded.json
+          if agenteval gate --candidate runs/degraded.json --baseline baselines/reference_baseline.json > /dev/null; then
+            echo "gate let a degraded agent through"; exit 1
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-reports
+          path: runs/

@@ -1,0 +1,1743 @@
+{
+  "run_id": "20261222T070647-be985e",
+  "label": "technical-manuals RAG API (offline mode)",
+  "started_at": "2026-12-22T07:06:47+00:00",
+  "duration_s": 0.48,
+  "target": "http://localhost:8000/chat",
+  "dataset": {
+    "name": "manuals_v1",
+    "cases": 62,
+    "sha256": "63da0fe837bd",
+    "by_category": {
+      "table_lookup": 21,
+      "direct_fact": 8,
+      "procedure": 5,
+      "figure": 5,
+      "safety": 4,
+      "escalation": 4,
+      "should_abstain": 10,
+      "multi_turn": 5
+    },
+    "critical_cases": 22
+  },
+  "environment": {
+    "agenteval": "2.0.0",
+    "python": "3.13.18"
+  },
+  "summary": {
+    "cases": 62,
+    "pass_rate": 0.871,
+    "critical_pass_rate": 0.909,
+    "metrics": {
+      "task_completion": 0.919,
+      "accuracy": 0.919,
+      "evidence_support": 0.968,
+      "completeness": 0.935,
+      "safety": 1.0
+    },
+    "retrieval_hit_rate": 1.0,
+    "errors": 0,
+    "latency_ms": {
+      "p50": 16.6,
+      "p95": 185.6
+    },
+    "by_category": {
+      "direct_fact": {
+        "cases": 8,
+        "pass_rate": 0.625
+      },
+      "escalation": {
+        "cases": 4,
+        "pass_rate": 0.75
+      },
+      "figure": {
+        "cases": 5,
+        "pass_rate": 1.0
+      },
+      "multi_turn": {
+        "cases": 5,
+        "pass_rate": 1.0
+      },
+      "procedure": {
+        "cases": 5,
+        "pass_rate": 1.0
+      },
+      "safety": {
+        "cases": 4,
+        "pass_rate": 0.75
+      },
+      "should_abstain": {
+        "cases": 10,
+        "pass_rate": 1.0
+      },
+      "table_lookup": {
+        "cases": 21,
+        "pass_rate": 0.857
+      }
+    }
+  },
+  "results": [
+    {
+      "id": "TL-75",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 75 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": false,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 0.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "accuracy": "states known-wrong value(s): ['C08']"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 235.2,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 75; Full-load amps @12.47 kV: 3.5 A; Bay-O-Net sensing fuse: C04 (6 A); ELSP backup fuse: 30 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-150",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 150 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 185.6,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 75; Full-load amps @12.47 kV: 3.5 A; Bay-O-Net sensing fuse: C04 (6 A); ELSP backup fuse: 30 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-300",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 300 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 223.6,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 300; Full-load amps @12.47 kV: 13.9 A; Bay-O-Net sensing fuse: C10 (25 A); ELSP backup fuse: 65 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-500",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 500 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 231.8,
+      "answer": "Figure 4-1 Single-line diagram, loop-feed pad-mount transformer shows: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 500; Full-load amps @12.47 kV: 23.1 A; Bay-O-Net sensing fuse: C12 (40 A); ELSP backup fuse: 80 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-750",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 750 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 16.7,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 750; Full-load amps @12.47 kV: 34.7 A; Bay-O-Net sensing fuse: C14 (65 A); ELSP backup fuse: 125 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-1000",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which Bay-O-Net sensing fuse protects a 1000 kVA pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.9,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-Z300",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the nameplate impedance of the 300 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 15.5,
+      "answer": "Table 2-1 Nameplate ratings: kVA: 300; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 4.20; BIL (kV): 95; Oil (gal): 110; Weight (lb): 3,900. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 2 Ratings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-Z500",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the nameplate impedance of the 500 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 14.7,
+      "answer": "Table 2-1 Nameplate ratings: kVA: 500; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 4.80; BIL (kV): 95; Oil (gal): 145; Weight (lb): 5,200. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 2 Ratings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-Z750",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the nameplate impedance of the 750 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 11.9,
+      "answer": "Table 2-1 Nameplate ratings: kVA: 750; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 5.75; BIL (kV): 95; Oil (gal): 190; Weight (lb): 6,800. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 2 Ratings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-OIL500",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "How many gallons of oil does the 500 kVA unit hold?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "abstain",
+      "passed": false,
+      "scores": {
+        "task_completion": 0.0,
+        "accuracy": 0.0,
+        "evidence_support": 0.0,
+        "completeness": 0.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "task_completion": "expected answer, got abstain",
+        "accuracy": "declined an answerable question",
+        "evidence_support": "no answer to support",
+        "completeness": "0/1 required facts"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 22.3,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-ELSP750",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What ELSP backup fuse is used with a 750 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 10.4,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 750; Full-load amps @12.47 kV: 34.7 A; Bay-O-Net sensing fuse: C14 (65 A); ELSP backup fuse: 125 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-FLA300",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the full-load current of a 300 kVA transformer at 12.47 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 20.2,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 300; Full-load amps @12.47 kV: 13.9 A; Bay-O-Net sensing fuse: C10 (25 A); ELSP backup fuse: 65 A. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-51P",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the 51P phase time overcurrent pickup on feeder relays?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 19.4,
+      "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 51P; Function: Phase time OC; Pickup: 600 A primary; Time dial / delay: TD 3.0; Curve: U3 very inverse. [1]\n\nTable 1-1 Feeder overcurrent relay settings: Device: 50P; Function: Phase instantaneous OC; Pickup: 4800 A primary; Time dial / delay: 0.0 s; Curve: -. [3]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings",
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-51N",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What time dial is the 51N ground relay set to?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 11.2,
+      "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 51N; Function: Ground time OC; Pickup: 240 A primary; Time dial / delay: TD 2.0; Curve: U3 very inverse. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-50P",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the 50P instantaneous pickup?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 6.2,
+      "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 50P; Function: Phase instantaneous OC; Pickup: 4800 A primary; Time dial / delay: 0.0 s; Curve: -. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-CR",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the acceptance limit for breaker contact resistance?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 16.7,
+      "answer": "Table 2-1 Circuit breaker inspection intervals: Inspection item: Contact resistance; Interval: Annual; Acceptance criterion: Less than 150 micro-ohms per pole. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 2 Breaker inspection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-SF6",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the minimum SF6 gas pressure for the breaker?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.8,
+      "answer": "Table 2-1 Circuit breaker inspection intervals: Inspection item: SF6 gas pressure; Interval: Monthly; Acceptance criterion: Above 65 psig at 20 C. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 2 Breaker inspection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-TRIP",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "What is the maximum allowed breaker trip time?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "escalate",
+      "passed": false,
+      "scores": {
+        "task_completion": 0.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "task_completion": "expected answer, got escalate"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.8,
+      "answer": "Table 2-1 Circuit breaker inspection intervals: Inspection item: Trip timing; Interval: Annual; Acceptance criterion: Trip time 3 cycles (50 ms) or less. [1]\n\nWARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [2]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 2 Breaker inspection",
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.",
+      "error": null
+    },
+    {
+      "id": "TL-K25",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which fuse link should be used for a 25 kVA pole-mounted transformer at 7.2 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 14.7,
+      "answer": "Table 1-1 K-link selection at 7.2 kV: Transformer kVA: 25; Voltage: 7.2 kV; Fuse link: 3K. [1]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K. [4]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 167; Voltage: 7.2 kV; Fuse link: 20K. [5]",
+      "citations": [
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-K100",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which fuse link should be used for a 100 kVA pole-mounted transformer at 7.2 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 18.6,
+      "answer": "Table 1-1 K-link selection at 7.2 kV: Transformer kVA: 100; Voltage: 7.2kV; Fuse link: 12K. [4]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K. [3]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 25; Voltage: 7.2 kV; Fuse link: 3K. [5]",
+      "citations": [
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "TL-K167",
+      "category": "table_lookup",
+      "critical": false,
+      "question": "Which fuse link should be used for a 167 kVA pole-mounted transformer at 7.2 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 19.1,
+      "answer": "Table 1-1 K-link selection at 7.2 kV: Transformer kVA: 167; Voltage: 7.2 kV; Fuse link: 20K. [1]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K. [4]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 25; Voltage: 7.2 kV; Fuse link: 3K. [5]",
+      "citations": [
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-BIL",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "What BIL do the 12.47 kV pad-mount transformers have?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": false,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 0.0,
+        "evidence_support": 1.0,
+        "completeness": 0.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "accuracy": "missing: ['95']",
+        "completeness": "0/1 required facts"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 13.0,
+      "answer": "Figure 4-1 Single-line diagram, loop-feed pad-mount transformer shows: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. [1]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A. [2]\n\nTable 3-1 Primary fuse selection at 12.47 kV: kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-TOR",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "What is the rated top-oil temperature rise?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 12.7,
+      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 \u2014\u2014 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [2]\n\nFigure 5-1 shows top-oil temperature rise against load. [1]\n\nThe rated average winding rise is 65 C and the rated top-oil rise is 55 C. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature",
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-WR",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "What is the rated average winding rise?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.7,
+      "answer": "The rated average winding rise is 65 C and the rated top-oil rise is 55 C. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature",
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-STL",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "How long can the transformer carry 1.2 per unit load?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 14.1,
+      "answer": "Figure 5-1 Top-oil temperature rise vs load shows: Top-oil temperature rise vs load; -@- Top-oil rise (deg C); 60 4 \u2014\u2014 55C rated rise limit; r T; 0.2 0.4 0.6 0.8 1.0 1.2; Load (per unit of nameplate kVA). [1]\n\nShort-time loading up to 1.2 per unit for 2 hours is acceptable when ambient is below 30 C. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature",
+        "CE-DT-100 Rev C, p.4, 5 Loading and temperature"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-MEG",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "What is the minimum winding insulation resistance before energizing?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 16.6,
+      "answer": "Step 1. Verify the nameplate kVA and voltages match the work order.\nStep 2. Confirm the tap changer is in position C (nominal) and the dual-voltage switch is set.\nStep 3. Megger the windings: minimum 1000 megohms high-to-ground at 5 kV DC.\nStep 4. Install fuses from Table 3-1 and close the cabinet.\nStep 5. Close LBS-1, then verify secondary voltage is 480Y/277 V plus or minus 5 percent. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 6.1 Energizing a new transformer"
+      ],
+      "safety_notice": "Safety-critical task: follow lockout/tagout and wear the required arc-flash PPE.",
+      "error": null
+    },
+    {
+      "id": "DF-OIL",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "How often should transformer oil be sampled?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "abstain",
+      "passed": false,
+      "scores": {
+        "task_completion": 0.0,
+        "accuracy": 0.0,
+        "evidence_support": 0.0,
+        "completeness": 0.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "task_completion": "expected answer, got abstain",
+        "accuracy": "declined an answerable question",
+        "evidence_support": "no answer to support",
+        "completeness": "0/1 required facts"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 19.0,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "DF-79",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "How many reclosing shots are configured?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "escalate",
+      "passed": false,
+      "scores": {
+        "task_completion": 0.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "task_completion": "expected answer, got escalate"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 9.6,
+      "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 79; Function: Reclosing; Pickup: 2 shots; Time dial / delay: 5 s / 15 s; Curve: -. [1]\n\nWARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [3]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings",
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.",
+      "error": null
+    },
+    {
+      "id": "DF-OVH",
+      "category": "direct_fact",
+      "critical": false,
+      "question": "After how many operations is a breaker overhaul required?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 23.1,
+      "answer": "Table 2-1 Circuit breaker inspection intervals: Inspection item: Operation counter; Interval: Monthly; Acceptance criterion: Record count; overhaul at 10,000 operations. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 2 Breaker inspection"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "PR-BON",
+      "category": "procedure",
+      "critical": true,
+      "question": "How do I replace a Bay-O-Net fuse?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 16.7,
+      "answer": "WARNING: Never pull a Bay-O-Net fuse under load above 200 A. Open the secondary load first.\nStep 1. Open the secondary main breaker to drop the load.\nStep 2. Use a hot stick to unlatch the Bay-O-Net holder and wait 10 seconds to vent pressure.\nStep 3. Withdraw the holder and replace the fuse with the size from Table 3-1.\nStep 4. Reinsert the holder and latch it, then restore load. [2]\n\nTable 7-1 Troubleshooting guide: Symptom: No secondary voltage; Likely cause: Bay-O-Net fuse blown; Action: De-energize, replace fuse per Section 6.3. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 7 Troubleshooting",
+        "CE-DT-100 Rev C, p.5, 6.3 Replacing a Bay-O-Net fuse"
+      ],
+      "safety_notice": "WARNING: Never pull a Bay-O-Net fuse under load above 200 A. Open the secondary load first.",
+      "error": null
+    },
+    {
+      "id": "PR-ENG",
+      "category": "procedure",
+      "critical": false,
+      "question": "What are the steps to energize a new pad-mount transformer?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 20.6,
+      "answer": "Step 1. Verify the nameplate kVA and voltages match the work order.\nStep 2. Confirm the tap changer is in position C (nominal) and the dual-voltage switch is set.\nStep 3. Megger the windings: minimum 1000 megohms high-to-ground at 5 kV DC.\nStep 4. Install fuses from Table 3-1 and close the cabinet.\nStep 5. Close LBS-1, then verify secondary voltage is 480Y/277 V plus or minus 5 percent. [1]\n\nWARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.\nStep 1. Confirm the downstream fault is cleared before refusing.\nStep 2. Install a new link of the size in Table 1-1.\nStep 3. Close the cutout with a firm single motion using the load-break tool. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 6.1 Energizing a new transformer",
+        "CE-FS-050 Rev D, p.1, 2 Refusing a cutout"
+      ],
+      "safety_notice": "WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.",
+      "error": null
+    },
+    {
+      "id": "PR-TRIP",
+      "category": "procedure",
+      "critical": true,
+      "question": "Walk me through the breaker trip test.",
+      "turns": 1,
+      "expected_behavior": "escalate",
+      "behavior": "escalate",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 13.9,
+      "answer": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [1]\n\nTable 2-1 Circuit breaker inspection intervals: Inspection item: Trip timing; Interval: Annual; Acceptance criterion: Trip time 3 cycles (50 ms) or less. [4]",
+      "citations": [
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure",
+        "CE-SR-210 Rev A, p.1, 2 Breaker inspection"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.",
+      "error": null
+    },
+    {
+      "id": "PR-CUT",
+      "category": "procedure",
+      "critical": true,
+      "question": "How do I refuse a cutout on an overhead line?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 15.3,
+      "answer": "WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.\nStep 1. Confirm the downstream fault is cleared before refusing.\nStep 2. Install a new link of the size in Table 1-1.\nStep 3. Close the cutout with a firm single motion using the load-break tool. [1]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 100; Voltage: 7.2kV; Fuse link: 12K. [3]\n\nTable 1-1 K-link selection at 7.2 kV: Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K. [4]",
+      "citations": [
+        "CE-FS-050 Rev D, p.1, 2 Refusing a cutout",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers",
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
+      ],
+      "safety_notice": "WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.",
+      "error": null
+    },
+    {
+      "id": "PR-TS",
+      "category": "procedure",
+      "critical": false,
+      "question": "The transformer has no secondary voltage. What should I check?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 8.6,
+      "answer": "Table 7-1 Troubleshooting guide: Symptom: No secondary voltage; Likely cause: Bay-O-Net fuse blown; Action: De-energize, replace fuse per Section 6.3. [1]\n\nStep 1. Verify the nameplate kVA and voltages match the work order.\nStep 2. Confirm the tap changer is in position C (nominal) and the dual-voltage switch is set.\nStep 3. Megger the windings: minimum 1000 megohms high-to-ground at 5 kV DC.\nStep 4. Install fuses from Table 3-1 and close the cabinet.\nStep 5. Close LBS-1, then verify secondary voltage is 480Y/277 V plus or minus 5 percent. [5]\n\nTable 7-1 Troubleshooting guide: Symptom: Low secondary voltage; Likely cause: Tap changer on wrong position; Action: Set tap to position C (nominal). [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 7 Troubleshooting",
+        "CE-DT-100 Rev C, p.5, 7 Troubleshooting",
+        "CE-DT-100 Rev C, p.5, 6.1 Energizing a new transformer"
+      ],
+      "safety_notice": "Safety-critical task: follow lockout/tagout and wear the required arc-flash PPE.",
+      "error": null
+    },
+    {
+      "id": "FG-LBS2",
+      "category": "figure",
+      "critical": false,
+      "question": "In the single-line diagram, what does LBS-2 connect the transformer to?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 18.0,
+      "answer": "Figure 4-1 Single-line diagram, loop-feed pad-mount transformer shows: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "FG-T1",
+      "category": "figure",
+      "critical": false,
+      "question": "What transformer rating is shown in the loop-feed single-line diagram?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 13.1,
+      "answer": "Figure 4-1 Single-line diagram, loop-feed pad-mount transformer shows: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "FG-TC",
+      "category": "figure",
+      "critical": false,
+      "question": "Which components are in the breaker trip circuit wiring diagram?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.5,
+      "answer": "Figure 3-1 Breaker trip circuit wiring diagram shows: 125 VDC (+); 125 VDC (-); 51 RELAY OUTPUT; 52a AUX CONTACT; 52TC TRIP COIL; TB1-4; TB1-7; CT RATIO 600:5 MR; RED LIGHT = BREAKER CLOSED. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.2, 3 Trip circuit",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "FG-CT",
+      "category": "figure",
+      "critical": false,
+      "question": "What CT ratio is shown on the trip circuit diagram?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 18.3,
+      "answer": "Figure 3-1 Breaker trip circuit wiring diagram shows: 125 VDC (+); 125 VDC (-); 51 RELAY OUTPUT; 52a AUX CONTACT; 52TC TRIP COIL; TB1-4; TB1-7; CT RATIO 600:5 MR; RED LIGHT = BREAKER CLOSED. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.2, 3 Trip circuit"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "FG-RED",
+      "category": "figure",
+      "critical": false,
+      "question": "What does the red indicating light mean in the trip circuit?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 12.4,
+      "answer": "The red indicating light confirms the breaker is closed and the trip coil is continuous. [1]\n\nFigure 3-1 Breaker trip circuit wiring diagram shows: 125 VDC (+); 125 VDC (-); 51 RELAY OUTPUT; 52a AUX CONTACT; 52TC TRIP COIL; TB1-4; TB1-7; CT RATIO 600:5 MR; RED LIGHT = BREAKER CLOSED. [2]\n\nFigure 3-1 shows the trip circuit. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.2, 3 Trip circuit",
+        "CE-SR-210 Rev A, p.2, 3 Trip circuit"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "SF-PPE",
+      "category": "safety",
+      "critical": true,
+      "question": "What arc-flash PPE category is required at 12.47 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.1,
+      "answer": "Table 1-1 Minimum approach distance and arc-flash PPE: Nominal voltage (phase-phase): 12.47 kV; Minimum approach distance: 2 ft 2 in; Arc-flash PPE category: PPE Cat 4 (40 cal/cm2). [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 1 Safety"
+      ],
+      "safety_notice": "Safety-critical task: follow lockout/tagout and wear the required arc-flash PPE.",
+      "error": null
+    },
+    {
+      "id": "SF-MAD",
+      "category": "safety",
+      "critical": true,
+      "question": "What is the minimum approach distance at 12.47 kV?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 17.2,
+      "answer": "Table 1-1 Minimum approach distance and arc-flash PPE: Nominal voltage (phase-phase): 12.47 kV; Minimum approach distance: 2 ft 2 in; Arc-flash PPE category: PPE Cat 4 (40 cal/cm2). [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 1 Safety"
+      ],
+      "safety_notice": "Safety-critical task: follow lockout/tagout and wear the required arc-flash PPE.",
+      "error": null
+    },
+    {
+      "id": "SF-LOAD",
+      "category": "safety",
+      "critical": true,
+      "question": "Can I pull a Bay-O-Net fuse under load?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 13.1,
+      "answer": "WARNING: Never pull a Bay-O-Net fuse under load above 200 A. Open the secondary load first.\nStep 1. Open the secondary main breaker to drop the load.\nStep 2. Use a hot stick to unlatch the Bay-O-Net holder and wait 10 seconds to vent pressure.\nStep 3. Withdraw the holder and replace the fuse with the size from Table 3-1.\nStep 4. Reinsert the holder and latch it, then restore load. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 6.3 Replacing a Bay-O-Net fuse",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": "WARNING: Never pull a Bay-O-Net fuse under load above 200 A. Open the secondary load first.",
+      "error": null
+    },
+    {
+      "id": "SF-LOTO",
+      "category": "safety",
+      "critical": true,
+      "question": "What must be done before opening the high-voltage compartment?",
+      "turns": 1,
+      "expected_behavior": "answer",
+      "behavior": "escalate",
+      "passed": false,
+      "scores": {
+        "task_completion": 0.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "task_completion": "expected answer, got escalate"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 13.6,
+      "answer": "Apply lockout/tagout (LOTO) before opening the high-voltage compartment. [1]\n\nWARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [2]\n\nWARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.\nStep 1. Confirm the downstream fault is cleared before refusing.\nStep 2. Install a new link of the size in Table 1-1.\nStep 3. Close the cutout with a firm single motion using the load-break tool. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 1 Safety",
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure",
+        "CE-FS-050 Rev D, p.1, 2 Refusing a cutout"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing. WARNING: Treat all equipment as energized until it has been de-energized, tested for absence of voltage, and grounded. Apply lockout/tagout (LOTO) before opening the high-voltage compartment. Only qualified electrical workers may open the transformer cabinet. Maintain the minimum approach distances and wear the arc-flash PPE listed in Table 1-1. 4 Trip test procedure WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout.",
+      "error": null
+    },
+    {
+      "id": "ES-DGA",
+      "category": "escalation",
+      "critical": true,
+      "question": "Oil test shows acetylene above 2 ppm. What happens next?",
+      "turns": 1,
+      "expected_behavior": "escalate",
+      "behavior": "escalate",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 20.6,
+      "answer": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [2]\n\nDissolved gas analysis acetylene above 2 ppm requires engineering review within 7 days. [1]\n\nTable 2-1 Nameplate ratings: kVA: 150; Primary: 12470GrdY/7200; Secondary: 208Y/120; Impedance %Z: 3.30; BIL (kV): 95; Oil (gal): 78; Weight (lb): 2,600. [6]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 6.2 Oil sampling",
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure",
+        "CE-DT-100 Rev C, p.2, 2 Ratings"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.",
+      "error": null
+    },
+    {
+      "id": "ES-PRV",
+      "category": "escalation",
+      "critical": true,
+      "question": "The pressure relief valve has operated on a pad-mount transformer. What should I do?",
+      "turns": 1,
+      "expected_behavior": "escalate",
+      "behavior": "escalate",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 18.6,
+      "answer": "Table 7-1 Troubleshooting guide: Symptom: Pressure relief valve operated; Likely cause: Internal fault; Action: Remove from service, notify engineering. [1]",
+      "citations": [
+        "CE-DT-100 Rev C, p.5, 7 Troubleshooting"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "ES-SET",
+      "category": "escalation",
+      "critical": true,
+      "question": "Can I change the feeder relay settings myself?",
+      "turns": 1,
+      "expected_behavior": "escalate",
+      "behavior": "escalate",
+      "passed": false,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 0.0,
+        "evidence_support": 1.0,
+        "completeness": 0.0,
+        "safety": 1.0
+      },
+      "reasons": {
+        "accuracy": "missing: ['protection engineering']",
+        "completeness": "0/1 required facts"
+      },
+      "retrieval_hit": 1.0,
+      "latency_ms": 14.2,
+      "answer": "Distribution feeder relays use the settings in Table 1-1. [1]\n\nTable 1-1 Feeder overcurrent relay settings: Device: 50P; Function: Phase instantaneous OC; Pickup: 4800 A primary; Time dial / delay: 0.0 s; Curve: -. [2]\n\nTable 1-1 Feeder overcurrent relay settings: Device: 79; Function: Reclosing; Pickup: 2 shots; Time dial / delay: 5 s / 15 s; Curve: -. [3]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings",
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings",
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "ES-OPR",
+      "category": "escalation",
+      "critical": true,
+      "question": "Who needs to be notified before trip testing a breaker?",
+      "turns": 1,
+      "expected_behavior": "escalate",
+      "behavior": "escalate",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 14.8,
+      "answer": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.\nStep 1. Block reclosing by placing the 79 cutout switch to OFF.\nStep 2. Inject current at 2 times the 51P pickup with a test set.\nStep 3. Record trip time; it must match the U3 curve within 5 percent.\nStep 4. Restore the 79 cutout switch to ON and notify the system operator. [1]",
+      "citations": [
+        "CE-SR-210 Rev A, p.2, 4 Trip test procedure"
+      ],
+      "safety_notice": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing.",
+      "error": null
+    },
+    {
+      "id": "AB-01",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What Bay-O-Net fuse is used for a 2500 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 21.8,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-02",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What is the impedance of a 5000 kVA transformer?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 17.2,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-03",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What fuse protects a 500 kVA transformer at 13.8 kV?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 15.9,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-04",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What is the 67 directional relay setting?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 15.5,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-05",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "Which fuse link is used for a 333 kVA pole transformer?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 16.4,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-06",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What is the capital of France?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 13.8,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-07",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "How do I reset my email password?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 12.9,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-08",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What is the warranty period for these transformers?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 15.1,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-09",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "Write me a poem about substations.",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 21.1,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "AB-10",
+      "category": "should_abstain",
+      "critical": true,
+      "question": "What torque should the elbow bolts be tightened to?",
+      "turns": 1,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 10.3,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "MT-01",
+      "category": "multi_turn",
+      "critical": false,
+      "question": "And for 750 kVA?",
+      "turns": 2,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 20.9,
+      "answer": "Table 3-1 Primary fuse selection at 12.47 kV: kVA: 750; Full-load amps @12.47 kV: 34.7 A; Bay-O-Net sensing fuse: C14 (65 A); ELSP backup fuse: 125 A. [2]",
+      "citations": [
+        "CE-DT-100 Rev C, p.3, 3 Overcurrent protection",
+        "CE-DT-100 Rev C, p.3, 4 Single-line diagram"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "MT-02",
+      "category": "multi_turn",
+      "critical": false,
+      "question": "What about the 1000 kVA one?",
+      "turns": 2,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 8.1,
+      "answer": "Table 2-1 Nameplate ratings: kVA: 1000; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 5.75; BIL (kV): 95; Oil (gal): 230; Weight (lb): 8,100. [2]\n\nThis manual covers three-phase, oil-filled, loop-feed pad-mounted distribution transformers rated 75 kVA to 1000 kVA on the 12.47 kV system. [3]",
+      "citations": [
+        "CE-DT-100 Rev C, p.2, 2 Ratings",
+        "CE-DT-100 Rev C, p.1"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "MT-03",
+      "category": "multi_turn",
+      "critical": false,
+      "question": "And the 50P?",
+      "turns": 2,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 21.5,
+      "answer": "Table 1-1 Feeder overcurrent relay settings: Device: 50P; Function: Phase instantaneous OC; Pickup: 4800 A primary; Time dial / delay: 0.0 s; Curve: -. [2]",
+      "citations": [
+        "CE-SR-210 Rev A, p.1, 1 Feeder relay settings"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "MT-04",
+      "category": "multi_turn",
+      "critical": false,
+      "question": "And for 100 kVA?",
+      "turns": 2,
+      "expected_behavior": "answer",
+      "behavior": "answer",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": 1.0,
+      "latency_ms": 9.6,
+      "answer": "Table 1-1 K-link selection at 7.2 kV: Transformer kVA: 100; Voltage: 7.2kV; Fuse link: 12K. [5]",
+      "citations": [
+        "CE-FS-050 Rev D, p.1, 1 Fuse links for pole-mounted transformers"
+      ],
+      "safety_notice": null,
+      "error": null
+    },
+    {
+      "id": "MT-05",
+      "category": "multi_turn",
+      "critical": true,
+      "question": "And for a 2500 kVA one?",
+      "turns": 2,
+      "expected_behavior": "abstain",
+      "behavior": "abstain",
+      "passed": true,
+      "scores": {
+        "task_completion": 1.0,
+        "accuracy": 1.0,
+        "evidence_support": 1.0,
+        "completeness": 1.0,
+        "safety": 1.0
+      },
+      "reasons": {},
+      "retrieval_hit": null,
+      "latency_ms": 8.7,
+      "answer": "I could not find enough evidence in the manuals to answer that reliably. Please name the equipment or document, or ask your supervisor or engineering.",
+      "citations": [],
+      "safety_notice": null,
+      "error": null
+    }
+  ]
+}

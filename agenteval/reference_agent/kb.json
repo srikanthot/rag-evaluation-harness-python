@@ -1,0 +1,455 @@
+{
+ "_note": "Knowledge base of the built-in reference agent: passages from the fictional Contoso Energy manuals.",
+ "passages": [
+  {
+   "id": "CE-DT-100-p2-000",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "1 Safety",
+   "kind": "text",
+   "text": "WARNING: Treat all equipment as energized until it has been de-energized, tested for absence of voltage, and grounded. Apply lockout/tagout (LOTO) before opening the high-voltage compartment. Only qualified electrical workers may open the transformer cabinet.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-001",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "1 Safety",
+   "kind": "table_row",
+   "text": "Minimum approach distance and arc-flash PPE. Nominal voltage: 120 - 480 V; Minimum approach distance: Avoid contact; Arc-flash PPE category: PPE Cat 2 (8 cal/cm2)",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-002",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "1 Safety",
+   "kind": "table_row",
+   "text": "Minimum approach distance and arc-flash PPE. Nominal voltage: 12.47 kV; Minimum approach distance: 2 ft 2 in; Arc-flash PPE category: PPE Cat 4 (40 cal/cm2)",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-003",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "1 Safety",
+   "kind": "table_row",
+   "text": "Minimum approach distance and arc-flash PPE. Nominal voltage: 34.5 kV; Minimum approach distance: 2 ft 9 in; Arc-flash PPE category: PPE Cat 4 (40 cal/cm2)",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-004",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "text",
+   "text": "Impedance is measured at the rated tap and 85 C reference temperature. Basic insulation level (BIL) is 95 kV for all 12.47 kV units.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-005",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 75; Primary: 12470GrdY/7200; Secondary: 208Y/120; Impedance %Z: 3.10; BIL (kV): 95; Oil (gal): 62; Weight (lb): 1,850",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-006",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 150; Primary: 12470GrdY/7200; Secondary: 208Y/120; Impedance %Z: 3.30; BIL (kV): 95; Oil (gal): 78; Weight (lb): 2,600",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-007",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 300; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 4.20; BIL (kV): 95; Oil (gal): 110; Weight (lb): 3,900",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-008",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 500; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 4.80; BIL (kV): 95; Oil (gal): 145; Weight (lb): 5,200",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-009",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 750; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 5.75; BIL (kV): 95; Oil (gal): 190; Weight (lb): 6,800",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p2-010",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 2,
+   "section": "2 Ratings",
+   "kind": "table_row",
+   "text": "Nameplate ratings (pad-mount transformer). kVA: 1000; Primary: 12470GrdY/7200; Secondary: 480Y/277; Impedance %Z: 5.75; BIL (kV): 95; Oil (gal): 230; Weight (lb): 8,100",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-011",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "text",
+   "text": "Each transformer is protected by a Bay-O-Net expulsion sensing fuse in series with a current-limiting ELSP backup fuse. Select fuses from Table 3-1. Never substitute a larger fuse than listed.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-012",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 75; Full-load amps @12.47 kV: 3.5 A; Bay-O-Net sensing fuse: C04 (6 A); ELSP backup fuse: 30 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-013",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 150; Full-load amps @12.47 kV: 6.9 A; Bay-O-Net sensing fuse: C08 (15 A); ELSP backup fuse: 30 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-014",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 300; Full-load amps @12.47 kV: 13.9 A; Bay-O-Net sensing fuse: C10 (25 A); ELSP backup fuse: 65 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-015",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 500; Full-load amps @12.47 kV: 23.1 A; Bay-O-Net sensing fuse: C12 (40 A); ELSP backup fuse: 80 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-016",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 750; Full-load amps @12.47 kV: 34.7 A; Bay-O-Net sensing fuse: C14 (65 A); ELSP backup fuse: 125 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-017",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "3 Overcurrent protection",
+   "kind": "table_row",
+   "text": "Primary fuse selection at 12.47 kV (pad-mount transformer). kVA: 1000; Full-load amps @12.47 kV: 46.3 A; Bay-O-Net sensing fuse: C16 (80 A); ELSP backup fuse: 150 A",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p3-018",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 3,
+   "section": "4 Single-line diagram",
+   "kind": "figure",
+   "text": "Figure 4-1 single-line diagram, loop-feed pad-mount transformer. Labels: SOURCE A 12.47 kV; LBS-1 600A; LBS-2 600A; SOURCE B 12.47 kV; BAY-O-NET FUSE + ELSP; T1 500 kVA 12470GrdY/7200 - 480Y/277 V; SECONDARY 480Y/277 V TO LOAD. Load-break switch LBS-1 connects Source A and LBS-2 connects Source B.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p4-019",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 4,
+   "section": "5 Loading and temperature",
+   "kind": "text",
+   "text": "The rated average winding rise is 65 C and the rated top-oil rise is 55 C. Short-time loading up to 1.2 per unit for 2 hours is acceptable when ambient is below 30 C.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-020",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "6.1 Energizing a new transformer",
+   "kind": "procedure",
+   "text": "Step 1. Verify the nameplate kVA and voltages match the work order. Step 2. Confirm the tap changer is in position C (nominal) and the dual-voltage switch is set. Step 3. Megger the windings: minimum 1000 megohms high-to-ground at 5 kV DC. Step 4. Install fuses from Table 3-1 and close the cabinet. Step 5. Close LBS-1, then verify secondary voltage is 480Y/277 V plus or minus 5 percent.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-021",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "6.2 Oil sampling",
+   "kind": "text",
+   "text": "Take an oil sample annually from the drain valve. Dissolved gas analysis acetylene above 2 ppm requires engineering review within 7 days.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-022",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "6.3 Replacing a Bay-O-Net fuse",
+   "kind": "procedure",
+   "text": "WARNING: Never pull a Bay-O-Net fuse under load above 200 A. Open the secondary load first. Step 1. Open the secondary main breaker to drop the load. Step 2. Use a hot stick to unlatch the Bay-O-Net holder and wait 10 seconds to vent pressure. Step 3. Withdraw the holder and replace the fuse with the size from Table 3-1. Step 4. Reinsert the holder and latch it, then restore load.",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-023",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "7 Troubleshooting",
+   "kind": "table_row",
+   "text": "Troubleshooting guide. Symptom: No secondary voltage; Likely cause: Bay-O-Net fuse blown; Action: De-energize, replace fuse per Section 6.3",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-024",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "7 Troubleshooting",
+   "kind": "table_row",
+   "text": "Troubleshooting guide. Symptom: Low secondary voltage; Likely cause: Tap changer on wrong position; Action: Set tap to position C (nominal)",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-025",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "7 Troubleshooting",
+   "kind": "table_row",
+   "text": "Troubleshooting guide. Symptom: Top-oil above 95 C; Likely cause: Overload or low oil level; Action: Reduce load, check oil gauge",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-DT-100-p5-026",
+   "doc_id": "CE-DT-100",
+   "revision": "C",
+   "page": 5,
+   "section": "7 Troubleshooting",
+   "kind": "table_row",
+   "text": "Troubleshooting guide. Symptom: Pressure relief valve operated; Likely cause: Internal fault; Action: Remove from service, notify engineering",
+   "title": "Pad-Mounted Distribution Transformer manual"
+  },
+  {
+   "id": "CE-SR-210-p1-027",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "1 Feeder relay settings",
+   "kind": "text",
+   "text": "Distribution feeder relays use the settings in Table 1-1 (CT ratio 600:5). Settings changes require approval from protection engineering.",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-028",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "1 Feeder relay settings",
+   "kind": "table_row",
+   "text": "Feeder overcurrent relay settings. Device: 50P; Function: Phase instantaneous OC; Pickup: 4800 A primary; Time dial / delay: 0.0 s; Curve: -",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-029",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "1 Feeder relay settings",
+   "kind": "table_row",
+   "text": "Feeder overcurrent relay settings. Device: 51P; Function: Phase time OC; Pickup: 600 A primary; Time dial / delay: TD 3.0; Curve: U3 very inverse",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-030",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "1 Feeder relay settings",
+   "kind": "table_row",
+   "text": "Feeder overcurrent relay settings. Device: 51N; Function: Ground time OC; Pickup: 240 A primary; Time dial / delay: TD 2.0; Curve: U3 very inverse",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-031",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "1 Feeder relay settings",
+   "kind": "table_row",
+   "text": "Feeder overcurrent relay settings. Device: 79; Function: Reclosing; Pickup: 2 shots; Time dial / delay: 5 s / 15 s; Curve: -",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-032",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "2 Breaker inspection",
+   "kind": "table_row",
+   "text": "Circuit breaker inspection intervals. Inspection item: Contact resistance; Interval: Annual; Acceptance criterion: Less than 150 micro-ohms per pole",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-033",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "2 Breaker inspection",
+   "kind": "table_row",
+   "text": "Circuit breaker inspection intervals. Inspection item: Trip timing; Interval: Annual; Acceptance criterion: Trip time 3 cycles (50 ms) or less",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-034",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "2 Breaker inspection",
+   "kind": "table_row",
+   "text": "Circuit breaker inspection intervals. Inspection item: SF6 gas pressure; Interval: Monthly; Acceptance criterion: Above 65 psig at 20 C",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p1-035",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 1,
+   "section": "2 Breaker inspection",
+   "kind": "table_row",
+   "text": "Circuit breaker inspection intervals. Inspection item: Operation counter; Interval: Monthly; Acceptance criterion: Record count; overhaul at 10,000 operations",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p2-036",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 2,
+   "section": "3 Trip circuit",
+   "kind": "figure",
+   "text": "Figure 3-1 breaker trip circuit wiring diagram. Labels: 125 VDC (+); 125 VDC (-); 51 RELAY OUTPUT; 52a AUX CONTACT; 52TC TRIP COIL; TB1-4; TB1-7; CT RATIO 600:5 MR; RED LIGHT = BREAKER CLOSED. The 51 relay output energizes the 52TC trip coil through the 52a auxiliary contact; the red light confirms the breaker is closed.",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-SR-210-p2-037",
+   "doc_id": "CE-SR-210",
+   "revision": "A",
+   "page": 2,
+   "section": "4 Trip test procedure",
+   "kind": "procedure",
+   "text": "WARNING: Notify the system operator and block reclosing (device 79) before trip testing. Step 1. Block reclosing by placing the 79 cutout switch to OFF. Step 2. Inject current at 2 times the 51P pickup with a test set. Step 3. Record trip time; it must match the U3 curve within 5 percent. Step 4. Restore the 79 cutout switch to ON and notify the system operator.",
+   "title": "Substation Protective Relay and Circuit Breaker Maintenance"
+  },
+  {
+   "id": "CE-FS-050-p1-038",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "text",
+   "text": "Use K-rated (fast) fuse links for single-phase pole-mounted transformers at 7.2 kV. Select the link from Table 1-1.",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-039",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "table_row",
+   "text": "K-link selection at 7.2 kV (pole-mounted transformer). Transformer kVA: 10; Voltage: 7.2 kV; Fuse link: 1K",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-040",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "table_row",
+   "text": "K-link selection at 7.2 kV (pole-mounted transformer). Transformer kVA: 25; Voltage: 7.2 kV; Fuse link: 3K",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-041",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "table_row",
+   "text": "K-link selection at 7.2 kV (pole-mounted transformer). Transformer kVA: 50; Voltage: 7.2 kV; Fuse link: 6K",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-042",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "table_row",
+   "text": "K-link selection at 7.2 kV (pole-mounted transformer). Transformer kVA: 100; Voltage: 7.2 kV; Fuse link: 12K",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-043",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "1 Fuse links for pole-mounted transformers",
+   "kind": "table_row",
+   "text": "K-link selection at 7.2 kV (pole-mounted transformer). Transformer kVA: 167; Voltage: 7.2 kV; Fuse link: 20K",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  },
+  {
+   "id": "CE-FS-050-p1-044",
+   "doc_id": "CE-FS-050",
+   "revision": "D",
+   "page": 1,
+   "section": "2 Refusing a cutout",
+   "kind": "procedure",
+   "text": "WARNING: Use a load-break tool when closing a cutout under load. Stand to the side, never directly under the cutout. Step 1. Confirm the downstream fault is cleared before refusing. Step 2. Install a new link of the size in Table 1-1. Step 3. Close the cutout with a firm single motion using the load-break tool.",
+   "title": "Overhead Line Fuse Coordination Field Guide"
+  }
+ ]
+}

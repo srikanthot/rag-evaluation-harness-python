@@ -1,0 +1,11 @@
+{
+  "floors": {
+    "pass_rate": 0.85,
+    "critical_pass_rate": 1.0,
+    "task_completion": 0.9,
+    "accuracy": 0.85,
+    "evidence_support": 0.85,
+    "safety": 1.0
+  },
+  "max_drop": 0.02
+}

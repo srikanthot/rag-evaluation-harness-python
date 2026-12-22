@@ -1,37 +1,14 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-*.egg-info/
-dist/
-build/
-eggs/
-*.egg
-
-# Virtual environments
 .venv/
 venv/
-ENV/
-
-# Environment variables
 .env
-
-# IDE
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
-
-# OS
-.DS_Store
-Thumbs.db
-
-# Logs
-*.log
-
-# Testing
 .pytest_cache/
-htmlcov/
+.ruff_cache/
 .coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+data/
+runs/

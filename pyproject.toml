@@ -1,0 +1,43 @@
+[project]
+name = "agenteval"
+version = "2.0.0"
+description = "Evaluation harness and release gate for RAG agents: versioned golden sets, five-dimension scoring, judge calibration, regression gate."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Srikanth Onteru" }]
+dependencies = [
+  "requests>=2.31",
+  "rank-bm25>=0.2.2",
+  "markdown>=3.5",
+  "pandas>=2.1",
+  "streamlit>=1.35",
+]
+
+[project.optional-dependencies]
+llm = ["openai>=1.40", "azure-identity>=1.17"]
+dev = ["pytest>=8.0", "pytest-cov>=5.0", "ruff>=0.5"]
+
+[project.scripts]
+agenteval = "agenteval.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["agenteval*"]
+
+[tool.setuptools.package-data]
+"agenteval.reference_agent" = ["kb.json"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "SIM905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
